@@ -1,0 +1,21 @@
+# Vivado / xsim outputs
+xsim.dir/
+*.jou
+*.log
+*.pb
+*.wdb
+*.vcd
+*.str
+.Xil/
+xsc.dir/
+*.dll
+*.so
+webtalk*
+work/
+sim_build/
+vivado_runs/
+__pycache__/
+build/
+*.gen/
+*.cache/
+*.ip_user_files/

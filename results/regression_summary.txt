@@ -1,0 +1,42 @@
+Regression: 10 tests x 2 DUTs x seeds 1..10 + vector_file  (Vivado 2022.2 xsim)
+Wall time: 11.0 min
+
+== iter
+  runs passed        : 101 / 101
+  checked txns       : 507,978
+  mismatches         : 0
+  missing/unexpected : 0 / 0
+  flushed by reset   : 2,506
+  randomize failures : 0
+  SVA failures       : 0
+  merged coverage    : 100.0%
+      tb_pkg::fp_coverage::cg_ops                   100.00%
+      tb_pkg::fp_coverage::cg_sign                  100.00%
+      tb_pkg::fp_coverage::cg_res                   100.00%
+      tb_pkg::fp_coverage::cg_flags                 100.00%
+      tb_pkg::fp_coverage::cg_expd                  100.00%
+      tb_pkg::hs_monitor::cg_in_idle                100.00%
+      tb_pkg::hs_monitor::cg_stall                  100.00%
+      tb_pkg::hs_monitor::cg_reset                  100.00%
+      tb_top.vif.vif.u_wb::cg_round                 100.00%
+
+== pipe
+  runs passed        : 101 / 101
+  checked txns       : 507,848
+  mismatches         : 0
+  missing/unexpected : 0 / 0
+  flushed by reset   : 2,636
+  randomize failures : 0
+  SVA failures       : 0
+  merged coverage    : 100.0%
+      tb_pkg::fp_coverage::cg_ops                   100.00%
+      tb_pkg::fp_coverage::cg_sign                  100.00%
+      tb_pkg::fp_coverage::cg_res                   100.00%
+      tb_pkg::fp_coverage::cg_flags                 100.00%
+      tb_pkg::fp_coverage::cg_expd                  100.00%
+      tb_pkg::hs_monitor::cg_in_idle                100.00%
+      tb_pkg::hs_monitor::cg_stall                  100.00%
+      tb_pkg::hs_monitor::cg_reset                  100.00%
+      tb_top.vif.vif.u_wb::cg_round                 100.00%
+
+REGRESSION PASSED

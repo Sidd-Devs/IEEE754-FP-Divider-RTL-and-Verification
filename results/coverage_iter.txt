@@ -1,0 +1,812 @@
+
+ Xcrg Functional Coverage Report 
+
+ // To generate a more detailed report in html format, please run xcrg -dir <database> -report_format html -report_dir <dir>
+ // This is a text report also in CSV format. By exporting to Excel and using , as the delimiter, the data can be split into individual rows and columns
+ // This report contains 3 sections, Total Summary, CoverGroups Summary and CoverPoint Tables sections 
+ // In order to navigate to a CoverPoint's Table, the TableTag printed for the respective covergroup/instance can be grepped in this report
+ // For example, if covergroup name is g1 and coverpoint is cp1, the TableTag to go to the Group's CoverPoint Table summary is g1_cp1 
+ // For example, if covergroup name is g1, instance name is i1, coverpoint is cp1, the TableTag to go to the Instance's CoverPoint Table summary is g1_i1_cp1 
+
+
+
+
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: Total Summary ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+
+   Date             :, 12/17/26 22:00:04 India Standard Time
+   User             :, siddh
+   Version          :, Vivado Simulator Coverage Report 2022.2
+   Command Line     :, D:/Vivado/2022.2/bin/unwrapped/win64.o/xcrg.exe -dir cov -report_format text -report_dir cov_merged 
+   Number of Tests  :, 1
+
+   Coverage Score            :, 100
+   Total Insts Score         :, 100
+   Total no of Cover Groups  :, 9
+   Total no of Instances     :, 9
+
+
+     CgName,                                           Score,      NumInsts,   AvgInstScore,   Weight,     Goal,       Merge Insts,    Get Inst Cov,   Per Inst,   AutoBinMax,     Comment,    
+
+       tb_pkg::fp_coverage::cg_ops                       ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+       tb_pkg::fp_coverage::cg_sign                      ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+       tb_pkg::fp_coverage::cg_res                       ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+       tb_pkg::fp_coverage::cg_flags                     ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+       tb_pkg::fp_coverage::cg_expd                      ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+       tb_pkg::hs_monitor::cg_in_idle                    ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+       tb_pkg::hs_monitor::cg_stall                      ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+       tb_pkg::hs_monitor::cg_reset                      ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+       tb_top.vif.vif.u_wb::cg_round                     ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+
+
+
+
+
+
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: CoverGroups Summary ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+
+Cover Group Details : tb_pkg::fp_coverage::cg_ops
+
+CgName,                                           Score,      NumInsts,   AvgInstScore,   Weight,     Goal,       Merge Insts,    Get Inst Cov,   Per Inst,   AutoBinMax,     Comment,    
+
+tb_pkg::fp_coverage::cg_ops                       ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+
+      Instances of CoverGroup - tb_pkg::fp_coverage::cg_ops
+
+             InstName,                                         Score,      Weight,     Goal,       AtLeast,    AutoBinMax, PrintMissing,   IsInst,     Comment,    
+             cov.cg_ops                                        ,100         ,1           ,100         ,1           ,64          ,0               ,1           ,            ,
+
+
+      Instance cov.cg_ops Cover Point Details 
+
+             Name,                                             TableTag,     Expected,   Uncovered,  Covered,    Percent,    Goal,       Weight,     AtLeast,    AutoBinMax, Comment,    
+             cp_a                                              ,cg_ops_cov.cg_ops_cp_a,6           ,0           ,6           ,100         ,100         ,1           ,1           ,64          ,            ,
+             cp_b                                              ,cg_ops_cov.cg_ops_cp_b,6           ,0           ,6           ,100         ,100         ,1           ,1           ,64          ,            ,
+
+
+      Instance cov.cg_ops Cross Cover Point Details 
+
+             Name,                                             TableTag,     Expected,   Uncovered,  Covered,    Percent,    Goal,       Weight,     AtLeast,    Comment,    
+             x_ab                                              ,cg_ops_cov.cg_ops_x_ab,36          ,0           ,36          ,100         ,100         ,1           ,1           ,            ,
+
+
+
+
+
+
+
+
+Cover Group Details : tb_pkg::fp_coverage::cg_sign
+
+CgName,                                           Score,      NumInsts,   AvgInstScore,   Weight,     Goal,       Merge Insts,    Get Inst Cov,   Per Inst,   AutoBinMax,     Comment,    
+
+tb_pkg::fp_coverage::cg_sign                      ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+
+      Instances of CoverGroup - tb_pkg::fp_coverage::cg_sign
+
+             InstName,                                         Score,      Weight,     Goal,       AtLeast,    AutoBinMax, PrintMissing,   IsInst,     Comment,    
+             cov.cg_sign                                       ,100         ,1           ,100         ,1           ,64          ,0               ,1           ,            ,
+
+
+      Instance cov.cg_sign Cover Point Details 
+
+             Name,                                             TableTag,     Expected,   Uncovered,  Covered,    Percent,    Goal,       Weight,     AtLeast,    AutoBinMax, Comment,    
+             cp_sa                                             ,cg_sign_cov.cg_sign_cp_sa,2           ,0           ,2           ,100         ,100         ,1           ,1           ,64          ,            ,
+             cp_sb                                             ,cg_sign_cov.cg_sign_cp_sb,2           ,0           ,2           ,100         ,100         ,1           ,1           ,64          ,            ,
+
+
+      Instance cov.cg_sign Cross Cover Point Details 
+
+             Name,                                             TableTag,     Expected,   Uncovered,  Covered,    Percent,    Goal,       Weight,     AtLeast,    Comment,    
+             x_s                                               ,cg_sign_cov.cg_sign_x_s,4           ,0           ,4           ,100         ,100         ,1           ,1           ,            ,
+
+
+
+
+
+
+
+
+Cover Group Details : tb_pkg::fp_coverage::cg_res
+
+CgName,                                           Score,      NumInsts,   AvgInstScore,   Weight,     Goal,       Merge Insts,    Get Inst Cov,   Per Inst,   AutoBinMax,     Comment,    
+
+tb_pkg::fp_coverage::cg_res                       ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+
+      Instances of CoverGroup - tb_pkg::fp_coverage::cg_res
+
+             InstName,                                         Score,      Weight,     Goal,       AtLeast,    AutoBinMax, PrintMissing,   IsInst,     Comment,    
+             cov.cg_res                                        ,100         ,1           ,100         ,1           ,64          ,0               ,1           ,            ,
+
+
+      Instance cov.cg_res Cover Point Details 
+
+             Name,                                             TableTag,     Expected,   Uncovered,  Covered,    Percent,    Goal,       Weight,     AtLeast,    AutoBinMax, Comment,    
+             cp_r                                              ,cg_res_cov.cg_res_cp_r,5           ,0           ,5           ,100         ,100         ,1           ,1           ,64          ,            ,
+
+
+
+
+
+
+
+
+Cover Group Details : tb_pkg::fp_coverage::cg_flags
+
+CgName,                                           Score,      NumInsts,   AvgInstScore,   Weight,     Goal,       Merge Insts,    Get Inst Cov,   Per Inst,   AutoBinMax,     Comment,    
+
+tb_pkg::fp_coverage::cg_flags                     ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+
+      Instances of CoverGroup - tb_pkg::fp_coverage::cg_flags
+
+             InstName,                                         Score,      Weight,     Goal,       AtLeast,    AutoBinMax, PrintMissing,   IsInst,     Comment,    
+             cov.cg_flags                                      ,100         ,1           ,100         ,1           ,64          ,0               ,1           ,            ,
+
+
+      Instance cov.cg_flags Cover Point Details 
+
+             Name,                                             TableTag,     Expected,   Uncovered,  Covered,    Percent,    Goal,       Weight,     AtLeast,    AutoBinMax, Comment,    
+             cp_nv                                             ,cg_flags_cov.cg_flags_cp_nv,2           ,0           ,2           ,100         ,100         ,1           ,1           ,64          ,            ,
+             cp_dz                                             ,cg_flags_cov.cg_flags_cp_dz,2           ,0           ,2           ,100         ,100         ,1           ,1           ,64          ,            ,
+             cp_of                                             ,cg_flags_cov.cg_flags_cp_of,2           ,0           ,2           ,100         ,100         ,1           ,1           ,64          ,            ,
+             cp_uf                                             ,cg_flags_cov.cg_flags_cp_uf,2           ,0           ,2           ,100         ,100         ,1           ,1           ,64          ,            ,
+             cp_nx                                             ,cg_flags_cov.cg_flags_cp_nx,2           ,0           ,2           ,100         ,100         ,1           ,1           ,64          ,            ,
+             cp_combo                                          ,cg_flags_cov.cg_flags_cp_combo,6           ,0           ,6           ,100         ,100         ,1           ,1           ,64          ,            ,
+
+
+
+
+
+
+
+
+Cover Group Details : tb_pkg::fp_coverage::cg_expd
+
+CgName,                                           Score,      NumInsts,   AvgInstScore,   Weight,     Goal,       Merge Insts,    Get Inst Cov,   Per Inst,   AutoBinMax,     Comment,    
+
+tb_pkg::fp_coverage::cg_expd                      ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+
+      Instances of CoverGroup - tb_pkg::fp_coverage::cg_expd
+
+             InstName,                                         Score,      Weight,     Goal,       AtLeast,    AutoBinMax, PrintMissing,   IsInst,     Comment,    
+             cov.cg_expd                                       ,100         ,1           ,100         ,1           ,64          ,0               ,1           ,            ,
+
+
+      Instance cov.cg_expd Cover Point Details 
+
+             Name,                                             TableTag,     Expected,   Uncovered,  Covered,    Percent,    Goal,       Weight,     AtLeast,    AutoBinMax, Comment,    
+             cp_d                                              ,cg_expd_cov.cg_expd_cp_d,7           ,0           ,7           ,100         ,100         ,1           ,1           ,64          ,            ,
+
+
+
+
+
+
+
+
+Cover Group Details : tb_pkg::hs_monitor::cg_in_idle
+
+CgName,                                           Score,      NumInsts,   AvgInstScore,   Weight,     Goal,       Merge Insts,    Get Inst Cov,   Per Inst,   AutoBinMax,     Comment,    
+
+tb_pkg::hs_monitor::cg_in_idle                    ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+
+      Instances of CoverGroup - tb_pkg::hs_monitor::cg_in_idle
+
+             InstName,                                         Score,      Weight,     Goal,       AtLeast,    AutoBinMax, PrintMissing,   IsInst,     Comment,    
+             hs.cg_in_idle                                     ,100         ,1           ,100         ,1           ,64          ,0               ,1           ,            ,
+
+
+      Instance hs.cg_in_idle Cover Point Details 
+
+             Name,                                             TableTag,     Expected,   Uncovered,  Covered,    Percent,    Goal,       Weight,     AtLeast,    AutoBinMax, Comment,    
+             cp                                                ,cg_in_idle_hs.cg_in_idle_cp,4           ,0           ,4           ,100         ,100         ,1           ,1           ,64          ,            ,
+
+
+
+
+
+
+
+
+Cover Group Details : tb_pkg::hs_monitor::cg_stall
+
+CgName,                                           Score,      NumInsts,   AvgInstScore,   Weight,     Goal,       Merge Insts,    Get Inst Cov,   Per Inst,   AutoBinMax,     Comment,    
+
+tb_pkg::hs_monitor::cg_stall                      ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+
+      Instances of CoverGroup - tb_pkg::hs_monitor::cg_stall
+
+             InstName,                                         Score,      Weight,     Goal,       AtLeast,    AutoBinMax, PrintMissing,   IsInst,     Comment,    
+             hs.cg_stall                                       ,100         ,1           ,100         ,1           ,64          ,0               ,1           ,            ,
+
+
+      Instance hs.cg_stall Cover Point Details 
+
+             Name,                                             TableTag,     Expected,   Uncovered,  Covered,    Percent,    Goal,       Weight,     AtLeast,    AutoBinMax, Comment,    
+             cp                                                ,cg_stall_hs.cg_stall_cp,4           ,0           ,4           ,100         ,100         ,1           ,1           ,64          ,            ,
+
+
+
+
+
+
+
+
+Cover Group Details : tb_pkg::hs_monitor::cg_reset
+
+CgName,                                           Score,      NumInsts,   AvgInstScore,   Weight,     Goal,       Merge Insts,    Get Inst Cov,   Per Inst,   AutoBinMax,     Comment,    
+
+tb_pkg::hs_monitor::cg_reset                      ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+
+      Instances of CoverGroup - tb_pkg::hs_monitor::cg_reset
+
+             InstName,                                         Score,      Weight,     Goal,       AtLeast,    AutoBinMax, PrintMissing,   IsInst,     Comment,    
+             hs.cg_reset                                       ,100         ,1           ,100         ,1           ,64          ,0               ,1           ,            ,
+
+
+      Instance hs.cg_reset Cover Point Details 
+
+             Name,                                             TableTag,     Expected,   Uncovered,  Covered,    Percent,    Goal,       Weight,     AtLeast,    AutoBinMax, Comment,    
+             cp                                                ,cg_reset_hs.cg_reset_cp,2           ,0           ,2           ,100         ,100         ,1           ,1           ,64          ,            ,
+
+
+
+
+
+
+
+
+Cover Group Details : tb_top.vif.vif.u_wb::cg_round
+
+CgName,                                           Score,      NumInsts,   AvgInstScore,   Weight,     Goal,       Merge Insts,    Get Inst Cov,   Per Inst,   AutoBinMax,     Comment,    
+
+tb_top.vif.vif.u_wb::cg_round                     ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+
+      Instances of CoverGroup - tb_top.vif.vif.u_wb::cg_round
+
+             InstName,                                         Score,      Weight,     Goal,       AtLeast,    AutoBinMax, PrintMissing,   IsInst,     Comment,    
+             cg                                                ,100         ,1           ,100         ,1           ,64          ,0               ,1           ,            ,
+
+
+      Instance cg Cover Point Details 
+
+             Name,                                             TableTag,     Expected,   Uncovered,  Covered,    Percent,    Goal,       Weight,     AtLeast,    AutoBinMax, Comment,    
+             cp_path                                           ,cg_round_cg_cp_path,2           ,0           ,2           ,100         ,100         ,1           ,1           ,64          ,            ,
+             cp_gsl                                            ,cg_round_cg_cp_gsl,8           ,0           ,8           ,100         ,100         ,1           ,1           ,64          ,            ,
+             cp_up                                             ,cg_round_cg_cp_up,2           ,0           ,2           ,100         ,100         ,1           ,1           ,64          ,            ,
+             cp_minn                                           ,cg_round_cg_cp_minn,1           ,0           ,1           ,100         ,100         ,1           ,1           ,64          ,            ,
+             cp_ovf                                            ,cg_round_cg_cp_ovf,1           ,0           ,1           ,100         ,100         ,1           ,1           ,64          ,            ,
+
+
+      Instance cg Cross Cover Point Details 
+
+             Name,                                             TableTag,     Expected,   Uncovered,  Covered,    Percent,    Goal,       Weight,     AtLeast,    Comment,    
+             x_round                                           ,cg_round_cg_x_round,14          ,0           ,14          ,100         ,100         ,1           ,1           ,            ,
+
+
+
+
+
+
+
+
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: CoverPoint Tables::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+
+ Cover Point Table for Inst : cov.cg_ops, Variable :, cp_a
+ Table tag :, cg_ops_cov.cg_ops_cp_a
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ UserDefined,   6           ,0           ,6           ,100         ,
+
+                     Covered bins 
+
+      Name,       Hit Count,  AtLeast,    
+      auto_OP_ZERO,21150       ,1           ,
+      auto_OP_SUB ,62358       ,1           ,
+      auto_OP_NORM,366024      ,1           ,
+      auto_OP_INF ,20824       ,1           ,
+      auto_OP_QNAN,18749       ,1           ,
+      auto_OP_SNAN,18873       ,1           ,
+
+
+
+
+
+
+ Cover Point Table for Inst : cov.cg_ops, Variable :, cp_b
+ Table tag :, cg_ops_cov.cg_ops_cp_b
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ UserDefined,   6           ,0           ,6           ,100         ,
+
+                     Covered bins 
+
+      Name,       Hit Count,  AtLeast,    
+      auto_OP_ZERO,20375       ,1           ,
+      auto_OP_SUB ,61306       ,1           ,
+      auto_OP_NORM,368306      ,1           ,
+      auto_OP_INF ,20972       ,1           ,
+      auto_OP_QNAN,18491       ,1           ,
+      auto_OP_SNAN,18528       ,1           ,
+
+
+
+
+
+
+ Cross Cover Point Table for Inst : cov.cg_ops, Variable :, x_ab
+ Table tag :, cg_ops_cov.cg_ops_x_ab
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ Total,          36          ,0           ,36          ,100         ,
+ Automatic,      36          ,0           ,36          ,1           ,
+
+                 Auto Covered bins 
+
+      cp_a            ,cp_b            ,Hit Count,  AtLeast,    
+      auto_OP_ZERO    ,auto_OP_ZERO    ,2471        ,1           ,
+      auto_OP_ZERO    ,auto_OP_SUB     ,2965        ,1           ,
+      auto_OP_ZERO    ,auto_OP_NORM    ,9459        ,1           ,
+      auto_OP_ZERO    ,auto_OP_INF     ,2435        ,1           ,
+      auto_OP_ZERO    ,auto_OP_QNAN    ,1910        ,1           ,
+      auto_OP_ZERO    ,auto_OP_SNAN    ,1910        ,1           ,
+      auto_OP_SUB     ,auto_OP_ZERO    ,2824        ,1           ,
+      auto_OP_SUB     ,auto_OP_SUB     ,13778       ,1           ,
+      auto_OP_SUB     ,auto_OP_NORM    ,37111       ,1           ,
+      auto_OP_SUB     ,auto_OP_INF     ,2963        ,1           ,
+      auto_OP_SUB     ,auto_OP_QNAN    ,2805        ,1           ,
+      auto_OP_SUB     ,auto_OP_SNAN    ,2877        ,1           ,
+      auto_OP_NORM    ,auto_OP_ZERO    ,8984        ,1           ,
+      auto_OP_NORM    ,auto_OP_SUB     ,35854       ,1           ,
+      auto_OP_NORM    ,auto_OP_NORM    ,294337      ,1           ,
+      auto_OP_NORM    ,auto_OP_INF     ,9263        ,1           ,
+      auto_OP_NORM    ,auto_OP_QNAN    ,8786        ,1           ,
+      auto_OP_NORM    ,auto_OP_SNAN    ,8800        ,1           ,
+      auto_OP_INF     ,auto_OP_ZERO    ,2357        ,1           ,
+      auto_OP_INF     ,auto_OP_SUB     ,2889        ,1           ,
+      auto_OP_INF     ,auto_OP_NORM    ,9279        ,1           ,
+      auto_OP_INF     ,auto_OP_INF     ,2482        ,1           ,
+      auto_OP_INF     ,auto_OP_QNAN    ,1916        ,1           ,
+      auto_OP_INF     ,auto_OP_SNAN    ,1901        ,1           ,
+      auto_OP_QNAN    ,auto_OP_ZERO    ,1814        ,1           ,
+      auto_OP_QNAN    ,auto_OP_SUB     ,2958        ,1           ,
+      auto_OP_QNAN    ,auto_OP_NORM    ,9052        ,1           ,
+      auto_OP_QNAN    ,auto_OP_INF     ,1898        ,1           ,
+      auto_OP_QNAN    ,auto_OP_QNAN    ,1522        ,1           ,
+      auto_OP_QNAN    ,auto_OP_SNAN    ,1505        ,1           ,
+      auto_OP_SNAN    ,auto_OP_ZERO    ,1925        ,1           ,
+      auto_OP_SNAN    ,auto_OP_SUB     ,2862        ,1           ,
+      auto_OP_SNAN    ,auto_OP_NORM    ,9068        ,1           ,
+      auto_OP_SNAN    ,auto_OP_INF     ,1931        ,1           ,
+      auto_OP_SNAN    ,auto_OP_QNAN    ,1552        ,1           ,
+      auto_OP_SNAN    ,auto_OP_SNAN    ,1535        ,1           ,
+
+
+
+
+
+
+ Cover Point Table for Inst : cov.cg_sign, Variable :, cp_sa
+ Table tag :, cg_sign_cov.cg_sign_cp_sa
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ Automatic,     2           ,0           ,2           ,100         ,
+
+                     Covered bins 
+
+      Name,       Hit Count,  AtLeast,    
+      auto[0]     ,250732      ,1           ,
+      auto[1]     ,257246      ,1           ,
+
+
+
+
+
+
+ Cover Point Table for Inst : cov.cg_sign, Variable :, cp_sb
+ Table tag :, cg_sign_cov.cg_sign_cp_sb
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ Automatic,     2           ,0           ,2           ,100         ,
+
+                     Covered bins 
+
+      Name,       Hit Count,  AtLeast,    
+      auto[0]     ,250985      ,1           ,
+      auto[1]     ,256993      ,1           ,
+
+
+
+
+
+
+ Cross Cover Point Table for Inst : cov.cg_sign, Variable :, x_s
+ Table tag :, cg_sign_cov.cg_sign_x_s
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ Total,          4           ,0           ,4           ,100         ,
+ Automatic,      4           ,0           ,4           ,1           ,
+
+                 Auto Covered bins 
+
+      cp_sa           ,cp_sb           ,Hit Count,  AtLeast,    
+      auto[0]         ,auto[0]         ,125824      ,1           ,
+      auto[0]         ,auto[1]         ,124908      ,1           ,
+      auto[1]         ,auto[0]         ,125161      ,1           ,
+      auto[1]         ,auto[1]         ,132085      ,1           ,
+
+
+
+
+
+
+ Cover Point Table for Inst : cov.cg_res, Variable :, cp_r
+ Table tag :, cg_res_cov.cg_res_cp_r
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ UserDefined,   5           ,0           ,5           ,100         ,
+
+                     Covered bins 
+
+      Name,       Hit Count,  AtLeast,    
+      zero        ,52944       ,1           ,
+      sub         ,54275       ,1           ,
+      norm        ,260945      ,1           ,
+      inf         ,66334       ,1           ,
+      nan         ,73480       ,1           ,
+
+
+
+
+
+
+ Cover Point Table for Inst : cov.cg_flags, Variable :, cp_nv
+ Table tag :, cg_flags_cov.cg_flags_cp_nv
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ Automatic,     2           ,0           ,2           ,100         ,
+
+                     Covered bins 
+
+      Name,       Hit Count,  AtLeast,    
+      auto[0]     ,467159      ,1           ,
+      auto[1]     ,40819       ,1           ,
+
+
+
+
+
+
+ Cover Point Table for Inst : cov.cg_flags, Variable :, cp_dz
+ Table tag :, cg_flags_cov.cg_flags_cp_dz
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ Automatic,     2           ,0           ,2           ,100         ,
+
+                     Covered bins 
+
+      Name,       Hit Count,  AtLeast,    
+      auto[0]     ,496170      ,1           ,
+      auto[1]     ,11808       ,1           ,
+
+
+
+
+
+
+ Cover Point Table for Inst : cov.cg_flags, Variable :, cp_of
+ Table tag :, cg_flags_cov.cg_flags_cp_of
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ Automatic,     2           ,0           ,2           ,100         ,
+
+                     Covered bins 
+
+      Name,       Hit Count,  AtLeast,    
+      auto[0]     ,467977      ,1           ,
+      auto[1]     ,40001       ,1           ,
+
+
+
+
+
+
+ Cover Point Table for Inst : cov.cg_flags, Variable :, cp_uf
+ Table tag :, cg_flags_cov.cg_flags_cp_uf
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ Automatic,     2           ,0           ,2           ,100         ,
+
+                     Covered bins 
+
+      Name,       Hit Count,  AtLeast,    
+      auto[0]     ,429130      ,1           ,
+      auto[1]     ,78848       ,1           ,
+
+
+
+
+
+
+ Cover Point Table for Inst : cov.cg_flags, Variable :, cp_nx
+ Table tag :, cg_flags_cov.cg_flags_cp_nx
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ Automatic,     2           ,0           ,2           ,100         ,
+
+                     Covered bins 
+
+      Name,       Hit Count,  AtLeast,    
+      auto[0]     ,153611      ,1           ,
+      auto[1]     ,354367      ,1           ,
+
+
+
+
+
+
+ Cover Point Table for Inst : cov.cg_flags, Variable :, cp_combo
+ Table tag :, cg_flags_cov.cg_flags_cp_combo
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ UserDefined,   6           ,0           ,6           ,100         ,
+
+                     Covered bins 
+
+      Name,       Hit Count,  AtLeast,    
+      none        ,100984      ,1           ,
+      nx          ,235518      ,1           ,
+      uf_nx       ,78848       ,1           ,
+      of_nx       ,40001       ,1           ,
+      dz          ,11808       ,1           ,
+      nv          ,40819       ,1           ,
+
+
+
+
+
+
+ Cover Point Table for Inst : cov.cg_expd, Variable :, cp_d
+ Table tag :, cg_expd_cov.cg_expd_cp_d
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ UserDefined,   7           ,0           ,7           ,100         ,
+
+                     Covered bins 
+
+      Name,       Hit Count,  AtLeast,    
+      below_m150  ,11715       ,1           ,
+      m150_to_m127,46467       ,1           ,
+      m126_to_m100,24072       ,1           ,
+      middle      ,152885      ,1           ,
+      p100_to_p126,28078       ,1           ,
+      p127_to_p128,12137       ,1           ,
+      above_p128  ,18983       ,1           ,
+
+
+
+
+
+
+ Cover Point Table for Inst : hs.cg_in_idle, Variable :, cp
+ Table tag :, cg_in_idle_hs.cg_in_idle_cp
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ UserDefined,   4           ,0           ,4           ,100         ,
+
+                     Covered bins 
+
+      Name,       Hit Count,  AtLeast,    
+      zero        ,499985      ,1           ,
+      one         ,386         ,1           ,
+      few         ,1469        ,1           ,
+      many        ,502185      ,1           ,
+
+
+
+
+
+
+ Cover Point Table for Inst : hs.cg_stall, Variable :, cp
+ Table tag :, cg_stall_hs.cg_stall_cp
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ UserDefined,   4           ,0           ,4           ,100         ,
+
+                     Covered bins 
+
+      Name,       Hit Count,  AtLeast,    
+      zero        ,494465      ,1           ,
+      one         ,7728        ,1           ,
+      few         ,5463        ,1           ,
+      many        ,507839      ,1           ,
+
+
+
+
+
+
+ Cover Point Table for Inst : hs.cg_reset, Variable :, cp
+ Table tag :, cg_reset_hs.cg_reset_cp
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ UserDefined,   2           ,0           ,2           ,100         ,
+
+                     Covered bins 
+
+      Name,       Hit Count,  AtLeast,    
+      idle        ,808         ,1           ,
+      busy        ,2506        ,1           ,
+
+
+
+
+
+
+ Cover Point Table for Inst : cg, Variable :, cp_path
+ Table tag :, cg_round_cg_cp_path
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ UserDefined,   2           ,0           ,2           ,100         ,
+
+                     Covered bins 
+
+      Name,       Hit Count,  AtLeast,    
+      normal      ,300851      ,1           ,
+      subnormal   ,80276       ,1           ,
+
+
+
+
+
+
+ Cover Point Table for Inst : cg, Variable :, cp_gsl
+ Table tag :, cg_round_cg_cp_gsl
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ UserDefined,   8           ,0           ,8           ,100         ,
+
+                     Covered bins 
+
+      Name,       Hit Count,  AtLeast,    
+      gsl_0       ,14451       ,1           ,
+      gsl_1       ,12281       ,1           ,
+      gsl_2       ,105681      ,1           ,
+      gsl_3       ,80661       ,1           ,
+      gsl_4       ,635         ,1           ,
+      gsl_5       ,713         ,1           ,
+      gsl_6       ,83388       ,1           ,
+      gsl_7       ,83317       ,1           ,
+
+
+
+
+
+
+ Cover Point Table for Inst : cg, Variable :, cp_up
+ Table tag :, cg_round_cg_cp_up
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ Automatic,     2           ,0           ,2           ,100         ,
+
+                     Covered bins 
+
+      Name,       Hit Count,  AtLeast,    
+      auto[0]     ,213709      ,1           ,
+      auto[1]     ,167418      ,1           ,
+
+
+
+
+
+
+ Cover Point Table for Inst : cg, Variable :, cp_minn
+ Table tag :, cg_round_cg_cp_minn
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ UserDefined,   1           ,0           ,1           ,100         ,
+
+                     Covered bins 
+
+      Name,       Hit Count,  AtLeast,    
+      hit         ,134         ,1           ,
+
+
+
+
+
+
+ Cover Point Table for Inst : cg, Variable :, cp_ovf
+ Table tag :, cg_round_cg_cp_ovf
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ UserDefined,   1           ,0           ,1           ,100         ,
+
+                     Covered bins 
+
+      Name,       Hit Count,  AtLeast,    
+      hit         ,40011       ,1           ,
+
+
+
+
+
+
+ Cross Cover Point Table for Inst : cg, Variable :, x_round
+ Table tag :, cg_round_cg_x_round
+
+                      Summary 
+
+ Category,       Expected,   Uncovered,  Covered,    Percent,    
+ Total,          14          ,0           ,14          ,100         ,
+ Automatic,      14          ,0           ,14          ,1           ,
+
+                 Auto Covered bins 
+
+      cp_path         ,cp_gsl          ,Hit Count,  AtLeast,    
+      normal          ,gsl_0           ,13706       ,1           ,
+      normal          ,gsl_1           ,11606       ,1           ,
+      normal          ,gsl_2           ,68264       ,1           ,
+      normal          ,gsl_3           ,68332       ,1           ,
+      normal          ,gsl_6           ,70350       ,1           ,
+      normal          ,gsl_7           ,68593       ,1           ,
+      subnormal       ,gsl_0           ,745         ,1           ,
+      subnormal       ,gsl_1           ,675         ,1           ,
+      subnormal       ,gsl_2           ,37417       ,1           ,
+      subnormal       ,gsl_3           ,12329       ,1           ,
+      subnormal       ,gsl_4           ,635         ,1           ,
+      subnormal       ,gsl_5           ,713         ,1           ,
+      subnormal       ,gsl_6           ,13038       ,1           ,
+      subnormal       ,gsl_7           ,14724       ,1           ,
+
+
+
+
+
+

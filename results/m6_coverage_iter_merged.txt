@@ -1,0 +1,27 @@
+ Xcrg Functional Coverage Report 
+ // To generate a more detailed report in html format, please run xcrg -dir <database> -report_format html -report_dir <dir>
+ // This is a text report also in CSV format. By exporting to Excel and using , as the delimiter, the data can be split into individual rows and columns
+ // This report contains 3 sections, Total Summary, CoverGroups Summary and CoverPoint Tables sections 
+ // In order to navigate to a CoverPoint's Table, the TableTag printed for the respective covergroup/instance can be grepped in this report
+ // For example, if covergroup name is g1 and coverpoint is cp1, the TableTag to go to the Group's CoverPoint Table summary is g1_cp1 
+ // For example, if covergroup name is g1, instance name is i1, coverpoint is cp1, the TableTag to go to the Instance's CoverPoint Table summary is g1_i1_cp1 
+:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: Total Summary ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+   Date             :, 12/17/26 20:01:48 India Standard Time
+   User             :, siddh
+   Version          :, Vivado Simulator Coverage Report 2022.2
+   Command Line     :, D:/Vivado/2022.2/bin/unwrapped/win64.o/xcrg.exe -dir cov -report_format text -report_dir cov_report 
+   Number of Tests  :, 1
+   Coverage Score            :, 100
+   Total Insts Score         :, 100
+   Total no of Cover Groups  :, 9
+   Total no of Instances     :, 9
+     CgName,                                           Score,      NumInsts,   AvgInstScore,   Weight,     Goal,       Merge Insts,    Get Inst Cov,   Per Inst,   AutoBinMax,     Comment,    
+       tb_pkg::fp_coverage::cg_ops                       ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+       tb_pkg::fp_coverage::cg_sign                      ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+       tb_pkg::fp_coverage::cg_res                       ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+       tb_pkg::fp_coverage::cg_flags                     ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+       tb_pkg::fp_coverage::cg_expd                      ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+       tb_pkg::hs_monitor::cg_in_idle                    ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+       tb_pkg::hs_monitor::cg_stall                      ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+       tb_pkg::hs_monitor::cg_reset                      ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,
+       tb_top.vif.vif.u_wb::cg_round                     ,100         ,1           ,100             ,1           ,100         ,0               ,0               ,0           ,64              ,            ,

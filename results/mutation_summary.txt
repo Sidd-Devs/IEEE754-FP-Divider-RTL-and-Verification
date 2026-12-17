@@ -1,0 +1,82 @@
+Mutation testing: 18 mutants, tests: 10 (seed 1, NUM=1000)
+
+M01  ties rounded away from zero instead of to even
+     iter  KILLED   by: scoreboard (6 mismatches)
+           failing tests: smoke, underflow_subnormal
+     pipe  KILLED   by: scoreboard (10 mismatches)
+           failing tests: smoke, underflow_subnormal
+M02  sticky bit ignored in rounding
+     iter  KILLED   by: scoreboard (1289 mismatches)
+           failing tests: smoke, random_normal, random_all, backpressure, back_to_back, special_cases, rounding_corners, underflow_subnormal, overflow_boundary, reset_mid_operation
+     pipe  KILLED   by: scoreboard (1268 mismatches)
+           failing tests: smoke, random_normal, random_all, backpressure, back_to_back, special_cases, rounding_corners, underflow_subnormal, overflow_boundary, reset_mid_operation
+M03  exponent bias off by one (126)
+     iter  KILLED   by: scoreboard (5639 mismatches)
+           failing tests: smoke, random_normal, random_all, backpressure, back_to_back, special_cases, rounding_corners, underflow_subnormal, overflow_boundary, reset_mid_operation
+     pipe  KILLED   by: scoreboard (5604 mismatches)
+           failing tests: smoke, random_normal, random_all, backpressure, back_to_back, special_cases, rounding_corners, underflow_subnormal, overflow_boundary, reset_mid_operation
+M04  subnormal input not normalized (no LZC shift)
+     iter  KILLED   by: scoreboard (932 mismatches)
+           failing tests: smoke, random_all, backpressure, back_to_back, special_cases, underflow_subnormal, overflow_boundary, reset_mid_operation
+     pipe  KILLED   by: scoreboard (868 mismatches)
+           failing tests: smoke, random_all, backpressure, back_to_back, special_cases, underflow_subnormal, overflow_boundary, reset_mid_operation
+M05  leading-zero count off by one
+     iter  KILLED   by: scoreboard (992 mismatches)
+           failing tests: smoke, random_all, backpressure, back_to_back, special_cases, underflow_subnormal, overflow_boundary, reset_mid_operation
+     pipe  KILLED   by: scoreboard (918 mismatches)
+           failing tests: smoke, random_all, backpressure, back_to_back, special_cases, underflow_subnormal, overflow_boundary, reset_mid_operation
+M06  subnormal output flushed to zero (no gradual underflow)
+     iter  KILLED   by: scoreboard (944 mismatches)
+           failing tests: smoke, random_all, backpressure, back_to_back, special_cases, underflow_subnormal, reset_mid_operation
+     pipe  KILLED   by: scoreboard (960 mismatches)
+           failing tests: smoke, random_all, backpressure, back_to_back, special_cases, underflow_subnormal, reset_mid_operation
+M07  overflow threshold off by one (254)
+     iter  KILLED   by: scoreboard (119 mismatches)
+           failing tests: random_all, backpressure, back_to_back, overflow_boundary, reset_mid_operation
+     pipe  KILLED   by: scoreboard (108 mismatches)
+           failing tests: smoke, random_all, backpressure, back_to_back, overflow_boundary, reset_mid_operation
+M08  UF raised for every subnormal result, even exact ones
+     iter  KILLED   by: scoreboard (19 mismatches); A-UF-NX x19
+           failing tests: smoke, underflow_subnormal
+     pipe  KILLED   by: scoreboard (21 mismatches); A-UF-NX x21
+           failing tests: smoke, underflow_subnormal
+M09  wrong sign for finite / inf (always +0)
+     iter  KILLED   by: scoreboard (170 mismatches)
+           failing tests: smoke, random_all, backpressure, back_to_back, special_cases, reset_mid_operation
+     pipe  KILLED   by: scoreboard (145 mismatches)
+           failing tests: smoke, random_all, backpressure, back_to_back, special_cases, reset_mid_operation
+M10  NaN result not canonical (payload bit set)
+     iter  KILLED   by: scoreboard (1799 mismatches); A-NAN-CANON x2055; A-NV-NAN x1144
+           failing tests: smoke, random_all, backpressure, back_to_back, special_cases, reset_mid_operation
+     pipe  KILLED   by: scoreboard (1815 mismatches); A-NAN-CANON x2054; A-NV-NAN x1130
+           failing tests: smoke, random_all, backpressure, back_to_back, special_cases, reset_mid_operation
+M11  DZ flag also raised for 0/0
+     iter  KILLED   by: scoreboard (64 mismatches); A-DZ-INF x66
+           failing tests: smoke, random_all, backpressure, back_to_back, special_cases, reset_mid_operation
+     pipe  KILLED   by: scoreboard (68 mismatches); A-DZ-INF x70
+           failing tests: smoke, random_all, backpressure, back_to_back, special_cases, reset_mid_operation
+M12  pre-normalize compare uses <= instead of <
+     iter  KILLED   by: scoreboard (41 mismatches)
+           failing tests: smoke, rounding_corners
+     pipe  KILLED   by: scoreboard (40 mismatches)
+           failing tests: smoke, rounding_corners
+M13  iter: in_ready also high in OUT state (v1 bug 8)
+     iter  KILLED   by: scoreboard (4515 mismatches); scoreboard (4582 lost/extra); A-INFLIGHT x159801; A-ITER-BUSY x31525; A-LAT-ITER x4838
+           failing tests: smoke, random_normal, random_all, backpressure, back_to_back, special_cases, rounding_corners, underflow_subnormal, overflow_boundary, reset_mid_operation
+M14  iter: divisor re-read from pins after the handshake (v1 bug 7)
+     iter  KILLED   by: scoreboard (5022 mismatches)
+           failing tests: smoke, random_normal, random_all, backpressure, back_to_back, special_cases, rounding_corners, underflow_subnormal, overflow_boundary, reset_mid_operation
+M15  iter: output dropped without waiting for out_ready (v1 bug 9)
+     iter  KILLED   by: scoreboard (753 mismatches); scoreboard (477 lost/extra); A-INFLIGHT x43010; A-ITER-BUSY x5126; A-OUT-STABLE x671
+           failing tests: backpressure, reset_mid_operation
+M16  pipe: stage 12 ignores the stall
+     pipe  KILLED   by: scoreboard (880 mismatches); scoreboard (9 lost/extra); A-INFLIGHT x19
+           failing tests: backpressure, reset_mid_operation
+M17  pipe: in_ready ignores the stall
+     pipe  KILLED   by: scoreboard (682 mismatches); scoreboard (284 lost/extra); A-INFLIGHT x2803; A-PIPE-READY x906; A-LAT-PIPE x3
+           failing tests: backpressure, reset_mid_operation
+M18  pipe: output register ignores the stall
+     pipe  KILLED   by: scoreboard (958 mismatches); scoreboard (325 lost/extra); A-INFLIGHT x3129; A-OUT-STABLE x641
+           failing tests: backpressure, reset_mid_operation
+
+MUTANTS KILLED: 18 / 18

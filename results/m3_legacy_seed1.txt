@@ -1,0 +1,162 @@
+== ref | smoke | normal | PASSED  
+   SCB: inputs accepted 16, outputs accepted 16
+   SCB: match 16, mismatch 0, unexpected 0, missing at end 0
+== ref | random_normal | normal | PASSED  
+   SCB: inputs accepted 5000, outputs accepted 5000
+   SCB: match 5000, mismatch 0, unexpected 0, missing at end 0
+== ref | random_all | normal | PASSED  
+   SCB: inputs accepted 5000, outputs accepted 5000
+   SCB: match 5000, mismatch 0, unexpected 0, missing at end 0
+== ref | backpressure | normal | PASSED  
+   SCB: inputs accepted 2000, outputs accepted 2000
+   SCB: match 2000, mismatch 0, unexpected 0, missing at end 0
+== ref | back_to_back | normal | PASSED  
+   SCB: inputs accepted 5000, outputs accepted 5000
+   SCB: match 5000, mismatch 0, unexpected 0, missing at end 0
+== legacy_iter | smoke | normal | FAILED  
+   SCB: inputs accepted 16, outputs accepted 8
+   SCB: match 0, mismatch 8, unexpected 0, missing at end 8
+   SCB:               MM_NAN 4
+   SCB:        MM_SPECIAL_OP 2
+   SCB:             MM_OTHER 2
+== legacy_iter | smoke | SERIAL | FAILED  
+   SCB: inputs accepted 16, outputs accepted 16
+   SCB: match 11, mismatch 5, unexpected 0, missing at end 0
+   SCB:      MM_SUBNORMAL_IN 1
+   SCB:     MM_UNDERFLOW_OUT 3
+   SCB:        MM_ROUND_1ULP 1
+== legacy_iter | smoke | SERIAL+JUNK | FAILED  
+   SCB: inputs accepted 16, outputs accepted 16
+   SCB: match 0, mismatch 16, unexpected 0, missing at end 0
+   SCB:               MM_NAN 4
+   SCB:        MM_SPECIAL_OP 2
+   SCB:      MM_SUBNORMAL_IN 2
+   SCB:     MM_UNDERFLOW_OUT 3
+   SCB:          MM_OVERFLOW 1
+   SCB:             MM_OTHER 4
+== legacy_iter | random_normal | normal | FAILED  
+   SCB: inputs accepted 5000, outputs accepted 2503
+   SCB: match 0, mismatch 2503, unexpected 0, missing at end 2497
+   SCB:             MM_OTHER 2503
+== legacy_iter | random_normal | SERIAL | FAILED  
+   SCB: inputs accepted 5000, outputs accepted 5000
+   SCB: match 1884, mismatch 3116, unexpected 0, missing at end 0
+   SCB:        MM_ROUND_1ULP 2552
+   SCB:    MM_PRECISION_2ULP 564
+== legacy_iter | random_normal | SERIAL+JUNK | FAILED  
+   SCB: inputs accepted 5000, outputs accepted 5000
+   SCB: match 0, mismatch 5000, unexpected 0, missing at end 0
+   SCB:             MM_OTHER 5000
+== legacy_iter | random_all | normal | FAILED  
+   SCB: inputs accepted 5000, outputs accepted 2506
+   SCB: match 105, mismatch 2401, unexpected 0, missing at end 2494
+   SCB:               MM_NAN 538
+   SCB:        MM_SPECIAL_OP 416
+   SCB:      MM_SUBNORMAL_IN 569
+   SCB:     MM_UNDERFLOW_OUT 96
+   SCB:          MM_OVERFLOW 107
+   SCB:             MM_OTHER 675
+== legacy_iter | random_all | SERIAL | FAILED  
+   SCB: inputs accepted 5000, outputs accepted 5000
+   SCB: match 3416, mismatch 1584, unexpected 0, missing at end 0
+   SCB:      MM_SUBNORMAL_IN 681
+   SCB:     MM_UNDERFLOW_OUT 74
+   SCB:        MM_ROUND_1ULP 674
+   SCB:    MM_PRECISION_2ULP 155
+== legacy_iter | random_all | SERIAL+JUNK | FAILED  
+   SCB: inputs accepted 5000, outputs accepted 5000
+   SCB: match 91, mismatch 4909, unexpected 0, missing at end 0
+   SCB:               MM_NAN 1184
+   SCB:        MM_SPECIAL_OP 831
+   SCB:      MM_SUBNORMAL_IN 1177
+   SCB:     MM_UNDERFLOW_OUT 193
+   SCB:          MM_OVERFLOW 181
+   SCB:             MM_OTHER 1343
+== legacy_iter | backpressure | normal | FAILED  
+   SCB: inputs accepted 2000, outputs accepted 522
+   SCB: match 27, mismatch 495, unexpected 0, missing at end 1478
+   SCB:               MM_NAN 105
+   SCB:        MM_SPECIAL_OP 90
+   SCB:      MM_SUBNORMAL_IN 121
+   SCB:     MM_UNDERFLOW_OUT 16
+   SCB:          MM_OVERFLOW 20
+   SCB:             MM_OTHER 143
+== legacy_iter | back_to_back | normal | FAILED  
+   SCB: inputs accepted 5000, outputs accepted 2500
+   SCB: match 203, mismatch 2297, unexpected 0, missing at end 2500
+   SCB:               MM_NAN 450
+   SCB:        MM_SPECIAL_OP 405
+   SCB:      MM_SUBNORMAL_IN 571
+   SCB:     MM_UNDERFLOW_OUT 96
+   SCB:          MM_OVERFLOW 102
+   SCB:             MM_OTHER 673
+== legacy_pipe | smoke | normal | FAILED  
+   SCB: inputs accepted 16, outputs accepted 16
+   SCB: match 11, mismatch 5, unexpected 0, missing at end 0
+   SCB:      MM_SUBNORMAL_IN 1
+   SCB:     MM_UNDERFLOW_OUT 3
+   SCB:        MM_ROUND_1ULP 1
+== legacy_pipe | smoke | SERIAL | FAILED  
+   SCB: inputs accepted 16, outputs accepted 16
+   SCB: match 11, mismatch 5, unexpected 0, missing at end 0
+   SCB:      MM_SUBNORMAL_IN 1
+   SCB:     MM_UNDERFLOW_OUT 3
+   SCB:        MM_ROUND_1ULP 1
+== legacy_pipe | smoke | SERIAL+JUNK | FAILED  
+   SCB: inputs accepted 16, outputs accepted 16
+   SCB: match 11, mismatch 5, unexpected 0, missing at end 0
+   SCB:      MM_SUBNORMAL_IN 1
+   SCB:     MM_UNDERFLOW_OUT 3
+   SCB:        MM_ROUND_1ULP 1
+== legacy_pipe | random_normal | normal | FAILED  
+   SCB: inputs accepted 5000, outputs accepted 5000
+   SCB: match 1884, mismatch 3116, unexpected 0, missing at end 0
+   SCB:        MM_ROUND_1ULP 2552
+   SCB:    MM_PRECISION_2ULP 564
+== legacy_pipe | random_normal | SERIAL | FAILED  
+   SCB: inputs accepted 5000, outputs accepted 5000
+   SCB: match 1884, mismatch 3116, unexpected 0, missing at end 0
+   SCB:        MM_ROUND_1ULP 2552
+   SCB:    MM_PRECISION_2ULP 564
+== legacy_pipe | random_normal | SERIAL+JUNK | FAILED  
+   SCB: inputs accepted 5000, outputs accepted 5000
+   SCB: match 1884, mismatch 3116, unexpected 0, missing at end 0
+   SCB:        MM_ROUND_1ULP 2552
+   SCB:    MM_PRECISION_2ULP 564
+== legacy_pipe | random_all | normal | FAILED  
+   SCB: inputs accepted 5000, outputs accepted 5000
+   SCB: match 3416, mismatch 1584, unexpected 0, missing at end 0
+   SCB:      MM_SUBNORMAL_IN 681
+   SCB:     MM_UNDERFLOW_OUT 74
+   SCB:        MM_ROUND_1ULP 674
+   SCB:    MM_PRECISION_2ULP 155
+== legacy_pipe | random_all | SERIAL | FAILED  
+   SCB: inputs accepted 5000, outputs accepted 5000
+   SCB: match 3416, mismatch 1584, unexpected 0, missing at end 0
+   SCB:      MM_SUBNORMAL_IN 681
+   SCB:     MM_UNDERFLOW_OUT 74
+   SCB:        MM_ROUND_1ULP 674
+   SCB:    MM_PRECISION_2ULP 155
+== legacy_pipe | random_all | SERIAL+JUNK | FAILED  
+   SCB: inputs accepted 5000, outputs accepted 5000
+   SCB: match 3416, mismatch 1584, unexpected 0, missing at end 0
+   SCB:      MM_SUBNORMAL_IN 681
+   SCB:     MM_UNDERFLOW_OUT 74
+   SCB:        MM_ROUND_1ULP 674
+   SCB:    MM_PRECISION_2ULP 155
+== legacy_pipe | backpressure | normal | FAILED  
+   SCB: inputs accepted 2000, outputs accepted 971
+   SCB: match 74, mismatch 897, unexpected 0, missing at end 1029
+   SCB:               MM_NAN 170
+   SCB:        MM_SPECIAL_OP 166
+   SCB:      MM_SUBNORMAL_IN 221
+   SCB:     MM_UNDERFLOW_OUT 33
+   SCB:          MM_OVERFLOW 39
+   SCB:             MM_OTHER 268
+== legacy_pipe | back_to_back | normal | FAILED  
+   SCB: inputs accepted 5000, outputs accepted 5000
+   SCB: match 3416, mismatch 1584, unexpected 0, missing at end 0
+   SCB:      MM_SUBNORMAL_IN 681
+   SCB:     MM_UNDERFLOW_OUT 74
+   SCB:        MM_ROUND_1ULP 674
+   SCB:    MM_PRECISION_2ULP 155

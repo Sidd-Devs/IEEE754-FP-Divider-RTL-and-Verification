@@ -1,0 +1,31 @@
+mutant,description,dut,killed,tests_failed,killed_by
+M01,ties rounded away from zero instead of to even,iter,True,smoke underflow_subnormal,scoreboard (6 mismatches)
+M01,ties rounded away from zero instead of to even,pipe,True,smoke underflow_subnormal,scoreboard (10 mismatches)
+M02,sticky bit ignored in rounding,iter,True,smoke random_normal random_all backpressure back_to_back special_cases rounding_corners underflow_subnormal overflow_boundary reset_mid_operation,scoreboard (1289 mismatches)
+M02,sticky bit ignored in rounding,pipe,True,smoke random_normal random_all backpressure back_to_back special_cases rounding_corners underflow_subnormal overflow_boundary reset_mid_operation,scoreboard (1268 mismatches)
+M03,exponent bias off by one (126),iter,True,smoke random_normal random_all backpressure back_to_back special_cases rounding_corners underflow_subnormal overflow_boundary reset_mid_operation,scoreboard (5639 mismatches)
+M03,exponent bias off by one (126),pipe,True,smoke random_normal random_all backpressure back_to_back special_cases rounding_corners underflow_subnormal overflow_boundary reset_mid_operation,scoreboard (5604 mismatches)
+M04,subnormal input not normalized (no LZC shift),iter,True,smoke random_all backpressure back_to_back special_cases underflow_subnormal overflow_boundary reset_mid_operation,scoreboard (932 mismatches)
+M04,subnormal input not normalized (no LZC shift),pipe,True,smoke random_all backpressure back_to_back special_cases underflow_subnormal overflow_boundary reset_mid_operation,scoreboard (868 mismatches)
+M05,leading-zero count off by one,iter,True,smoke random_all backpressure back_to_back special_cases underflow_subnormal overflow_boundary reset_mid_operation,scoreboard (992 mismatches)
+M05,leading-zero count off by one,pipe,True,smoke random_all backpressure back_to_back special_cases underflow_subnormal overflow_boundary reset_mid_operation,scoreboard (918 mismatches)
+M06,subnormal output flushed to zero (no gradual underflow),iter,True,smoke random_all backpressure back_to_back special_cases underflow_subnormal reset_mid_operation,scoreboard (944 mismatches)
+M06,subnormal output flushed to zero (no gradual underflow),pipe,True,smoke random_all backpressure back_to_back special_cases underflow_subnormal reset_mid_operation,scoreboard (960 mismatches)
+M07,overflow threshold off by one (254),iter,True,random_all backpressure back_to_back overflow_boundary reset_mid_operation,scoreboard (119 mismatches)
+M07,overflow threshold off by one (254),pipe,True,smoke random_all backpressure back_to_back overflow_boundary reset_mid_operation,scoreboard (108 mismatches)
+M08,"UF raised for every subnormal result, even exact ones",iter,True,smoke underflow_subnormal,scoreboard (19 mismatches); A-UF-NX x19
+M08,"UF raised for every subnormal result, even exact ones",pipe,True,smoke underflow_subnormal,scoreboard (21 mismatches); A-UF-NX x21
+M09,wrong sign for finite / inf (always +0),iter,True,smoke random_all backpressure back_to_back special_cases reset_mid_operation,scoreboard (170 mismatches)
+M09,wrong sign for finite / inf (always +0),pipe,True,smoke random_all backpressure back_to_back special_cases reset_mid_operation,scoreboard (145 mismatches)
+M10,NaN result not canonical (payload bit set),iter,True,smoke random_all backpressure back_to_back special_cases reset_mid_operation,scoreboard (1799 mismatches); A-NAN-CANON x2055; A-NV-NAN x1144
+M10,NaN result not canonical (payload bit set),pipe,True,smoke random_all backpressure back_to_back special_cases reset_mid_operation,scoreboard (1815 mismatches); A-NAN-CANON x2054; A-NV-NAN x1130
+M11,DZ flag also raised for 0/0,iter,True,smoke random_all backpressure back_to_back special_cases reset_mid_operation,scoreboard (64 mismatches); A-DZ-INF x66
+M11,DZ flag also raised for 0/0,pipe,True,smoke random_all backpressure back_to_back special_cases reset_mid_operation,scoreboard (68 mismatches); A-DZ-INF x70
+M12,pre-normalize compare uses <= instead of <,iter,True,smoke rounding_corners,scoreboard (41 mismatches)
+M12,pre-normalize compare uses <= instead of <,pipe,True,smoke rounding_corners,scoreboard (40 mismatches)
+M13,iter: in_ready also high in OUT state (v1 bug 8),iter,True,smoke random_normal random_all backpressure back_to_back special_cases rounding_corners underflow_subnormal overflow_boundary reset_mid_operation,scoreboard (4515 mismatches); scoreboard (4582 lost/extra); A-INFLIGHT x159801; A-ITER-BUSY x31525; A-LAT-ITER x4838
+M14,iter: divisor re-read from pins after the handshake (v1 bug 7),iter,True,smoke random_normal random_all backpressure back_to_back special_cases rounding_corners underflow_subnormal overflow_boundary reset_mid_operation,scoreboard (5022 mismatches)
+M15,iter: output dropped without waiting for out_ready (v1 bug 9),iter,True,backpressure reset_mid_operation,scoreboard (753 mismatches); scoreboard (477 lost/extra); A-INFLIGHT x43010; A-ITER-BUSY x5126; A-OUT-STABLE x671
+M16,pipe: stage 12 ignores the stall,pipe,True,backpressure reset_mid_operation,scoreboard (880 mismatches); scoreboard (9 lost/extra); A-INFLIGHT x19
+M17,pipe: in_ready ignores the stall,pipe,True,backpressure reset_mid_operation,scoreboard (682 mismatches); scoreboard (284 lost/extra); A-INFLIGHT x2803; A-PIPE-READY x906; A-LAT-PIPE x3
+M18,pipe: output register ignores the stall,pipe,True,backpressure reset_mid_operation,scoreboard (958 mismatches); scoreboard (325 lost/extra); A-INFLIGHT x3129; A-OUT-STABLE x641
